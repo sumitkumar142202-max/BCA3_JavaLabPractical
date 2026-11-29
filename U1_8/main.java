@@ -1,6 +1,7 @@
 // U1.8
-class U1_8 {
+public class Main {
     public static void main(String[] args) {
+        args = new String[]{"7"};
         int n = Integer.parseInt(args[0]);
         if (n % 2 == 0)
             System.out.println(n + " is Even");
@@ -8,3 +9,4 @@ class U1_8 {
             System.out.println(n + " is Odd");
     }
 }
+ 
