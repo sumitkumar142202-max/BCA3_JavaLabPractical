@@ -1,15 +1,18 @@
 // U2.1
-interface Animal {
-    void sound();
-}
-class Dog implements Animal {
-    public void sound() {
-        System.out.println("Dog barks");
-    }
-}
-class U2_1 {
+public class Main {
     public static void main(String[] args) {
         Dog d = new Dog();
         d.sound();
     }
 }
+ 
+interface Animal {
+    void sound();
+}
+ 
+class Dog implements Animal {
+    public void sound() {
+        System.out.println("Dog barks");
+    }
+}
+ 
